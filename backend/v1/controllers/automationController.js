@@ -3,6 +3,7 @@ import { executeVehicleRegister } from './vehicleRegisterController.js';
 import { executeVehicleTransfer } from './vehicleTransferController.js';
 import { executeEidRegister } from './eidRegisterController.js';
 import { executeEidSearch } from './eidSearchController.js';
+import { waitForBackend } from '../utils/waitForBackend.js';
 
 const taskControllers = {
     'vehicle_search': executeVehicleSearch,
@@ -30,6 +31,13 @@ export const executeTask = async (req, res) => {
             });
         }
         
+       // Check backend readiness before read-only search tasks
+        if (taskType === 'vehicle_search') {
+            await waitForBackend(process.env.VAHAN_BACKEND_URL);
+        } else if (taskType === 'eid_search') {
+            await waitForBackend(process.env.EID_BACKEND_URL);
+        }
+
         // Dynamically route the request to the correct controller
         return await controller(req, res);
 
