@@ -53,7 +53,7 @@ async function searchVehicle(event) {
     }
 
     try {
-        const response = await fetch(`https://mock-vahan-backend.onrender.com/api/vehicle/${regNumber}`);
+        const response = await fetch(`http://localhost:5001/api/vehicle/${regNumber}`);
 
         if (!response.ok) {
             const errorData = await response.json();
@@ -178,7 +178,7 @@ async function handleSendOTP(event) {
     btn.textContent = 'Sending...';
 
     try {
-        const response = await fetch('https://mock-vahan-backend.onrender.com/api/auth/send-otp', {
+        const response = await fetch('http://localhost:5001/api/auth/send-otp', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ email: email })
@@ -220,7 +220,7 @@ async function handleVerifyOTP(event) {
     btn.textContent = 'Verifying...';
 
     try {
-        const response = await fetch('https://mock-vahan-backend.onrender.com/api/auth/verify-otp', {
+        const response = await fetch('http://localhost:5001/api/auth/verify-otp', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
             body: JSON.stringify({ email: email, otp: otp })
@@ -346,7 +346,7 @@ async function switchDashTab(tabName) {
         
         try {
             // Fetch user's vehicles from backend
-            const response = await fetch('https://mock-vahan-backend.onrender.com/api/vehicle/my-vehicles', {
+            const response = await fetch('http://localhost:5001/api/vehicle/my-vehicles', {
                 headers: { 'Authorization': `Bearer ${getAuthToken()}` }
             });
             
@@ -612,7 +612,7 @@ async function submitNewReg(event) {
     };
 
     try {
-        const response = await fetch('https://mock-vahan-backend.onrender.com/api/vehicle/register', {
+        const response = await fetch('http://localhost:5001/api/vehicle/register', {
             method: 'POST',
             headers: getAuthHeaders(),
             body: JSON.stringify(newVehicle)
@@ -669,7 +669,7 @@ async function submitTransfer(event) {
     };
 
     try {
-        const response = await fetch(`https://mock-vahan-backend.onrender.com/api/vehicle/transfer/${regNo}`, {
+        const response = await fetch(`http://localhost:5001/api/vehicle/transfer/${regNo}`, {
             method: 'PUT',
             headers: getAuthHeaders(),
             body: JSON.stringify(transferDetails)
@@ -725,7 +725,7 @@ async function submitUpdateDetails(event) {
     };
 
     try {
-        const response = await fetch(`https://mock-vahan-backend.onrender.com/api/vehicle/update/${regNo}`, {
+        const response = await fetch(`http://localhost:5001/api/vehicle/update/${regNo}`, {
             method: 'PUT',
             headers: getAuthHeaders(),
             body: JSON.stringify(updateDetails)

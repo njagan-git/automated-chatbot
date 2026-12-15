@@ -2,7 +2,7 @@ import axios from 'axios';
 
 // Create a custom axios instance
 const api = axios.create({
-    baseURL: 'https://chatbot-main-backend.onrender.com/v1/api', // Adjust this if your backend prefix is different
+    baseURL: 'http://localhost:3000/v1/api', // Adjust this if your backend prefix is different
     headers: {
         'Content-Type': 'application/json'
     }

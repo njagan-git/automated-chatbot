@@ -29,7 +29,7 @@ class BrowserManager {
             const isHeadless = process.env.NODE_ENV === 'production' || process.env.HEADLESS === 'true';
             this.browserPromise = chromium.launch({ 
                 headless: isHeadless,
-                args: ['--no-sandbox', '--disable-setuid-sandbox', '--disable-dev-shm-usage', '--single-process']
+                args: ['--no-sandbox', '--disable-setuid-sandbox', '--disable-dev-shm-usage']
             }).then(browser => {
                 browser.on('disconnected', () => {
                     console.log("Playwright detected browser disconnection! Proactively clearing promise...");
