@@ -71,7 +71,7 @@ const EidForm = ({ onComplete, onCancel }) => {
                     <button 
                         type="submit"
                         disabled={isSubmitting}
-                        style={{ flex: 1, padding: '0.5rem', background: '#3b82f6', border: 'none', borderRadius: '6px', color: 'white', cursor: 'pointer' }}
+                        style={{ flex: 1, padding: '0.5rem', background: '#047857', border: 'none', borderRadius: '6px', color: 'white', cursor: 'pointer' }}
                     >
                         {isSubmitting ? 'Registering...' : 'Submit'}
                     </button>

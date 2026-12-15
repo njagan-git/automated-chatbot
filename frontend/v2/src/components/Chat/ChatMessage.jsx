@@ -7,10 +7,10 @@ const ChatMessage = ({ message }) => {
     const isSystem = message.type === 'system';
 
     const getBackground = () => {
-        if (isUser) return '#3b82f6'; // Blue
+        if (isUser) return '#047857'; // Emerald
         if (isError) return '#fee2e2'; // Light Red
         if (isSystem) return '#f1f5f9'; // Slate
-        return '#ffffff'; // Bot White
+        return '#E8EEEC'; // Bot Soft Grey
     };
 
     const getTextColor = () => {

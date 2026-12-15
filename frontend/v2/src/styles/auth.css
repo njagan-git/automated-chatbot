@@ -1,10 +1,10 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
 
 :root {
-  --primary-color: #6366f1; /* Vibrant Indigo */
-  --primary-hover: #4f46e5;
-  --bg-dark: #0f172a;
-  --bg-card: rgba(30, 41, 59, 0.7);
+  --primary-color: #047857; /* Emerald */
+  --primary-hover: #065F46;
+  --bg-dark: #181C20;
+  --bg-card: #242B30;
   --text-light: #f8fafc;
   --text-muted: #94a3b8;
   --border-color: rgba(255, 255, 255, 0.1);
@@ -27,7 +27,7 @@ body {
   align-items: center;
   justify-content: center;
   background-image: 
-    radial-gradient(at 0% 0%, rgba(99, 102, 241, 0.15) 0px, transparent 50%),
+    radial-gradient(at 0% 0%, rgba(4, 120, 87, 0.15) 0px, transparent 50%),
     radial-gradient(at 100% 100%, rgba(16, 185, 129, 0.15) 0px, transparent 50%);
 }
 
@@ -58,7 +58,7 @@ body {
   font-size: 1.8rem;
   font-weight: 700;
   margin-bottom: 0.5rem;
-  background: linear-gradient(to right, #818cf8, #a78bfa);
+  background: linear-gradient(to right, #6EE7B7, #34D399);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -91,7 +91,7 @@ body {
 .input-group input {
   width: 100%;
   padding: 0.85rem 1rem;
-  background: rgba(15, 23, 42, 0.6);
+  background: #181C20;
   border: 1px solid var(--border-color);
   border-radius: 10px;
   color: var(--text-light);
@@ -101,8 +101,8 @@ body {
 
 .input-group input:focus {
   outline: none;
-  border-color: var(--primary-color);
-  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+  border-color: #6EE7B7;
+  box-shadow: 0 0 0 3px rgba(4, 120, 87, 0.2);
 }
 
 .input-group input::placeholder {
@@ -130,7 +130,7 @@ body {
 .auth-btn:hover {
   background: var(--primary-hover);
   transform: translateY(-2px);
-  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3);
+  box-shadow: 0 4px 12px rgba(4, 120, 87, 0.3);
 }
 
 .auth-btn:active {
@@ -152,14 +152,14 @@ body {
 }
 
 .auth-footer a {
-  color: var(--primary-color);
+  color: #6EE7B7;
   text-decoration: none;
   font-weight: 500;
   transition: color 0.2s ease;
 }
 
 .auth-footer a:hover {
-  color: #818cf8;
+  color: #6EE7B7;
   text-decoration: underline;
 }
 
@@ -257,7 +257,7 @@ body {
   width: 80px;
   height: 80px;
   border-radius: 50%;
-  background: linear-gradient(135deg, var(--primary-color), #a78bfa);
+  background: linear-gradient(135deg, var(--primary-color), #34D399);
   display: flex;
   align-items: center;
   justify-content: center;

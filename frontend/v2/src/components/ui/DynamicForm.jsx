@@ -33,7 +33,7 @@ const DynamicForm = ({ fields, onSubmit, loading }) => {
         <form onSubmit={handleSubmit} style={{ 
             marginTop: '1.5rem', 
             padding: '2rem', 
-            background: 'rgba(30, 41, 59, 0.7)', 
+            background: '#242B30',
             backdropFilter: 'blur(12px)',
             WebkitBackdropFilter: 'blur(12px)',
             borderRadius: '20px', 
@@ -49,7 +49,7 @@ const DynamicForm = ({ fields, onSubmit, loading }) => {
                 color: '#f8fafc', 
                 fontSize: '1.4rem', 
                 fontWeight: '600',
-                background: 'linear-gradient(to right, #818cf8, #a78bfa)',
+                background: 'linear-gradient(to right, #6EE7B7, #34D399)',
                 WebkitBackgroundClip: 'text',
                 WebkitTextFillColor: 'transparent'
             }}>
@@ -66,7 +66,7 @@ const DynamicForm = ({ fields, onSubmit, loading }) => {
                             <img 
                                 src={field.image_url} 
                                 alt="captcha" 
-                                style={{ display: 'block', marginBottom: '0.5rem', borderRadius: '10px', border: '1px solid rgba(255, 255, 255, 0.1)', background: 'rgba(15, 23, 42, 0.6)' }} 
+                                style={{ display: 'block', marginBottom: '0.5rem', borderRadius: '10px', border: '1px solid rgba(255, 255, 255, 0.1)', background: '#181C20' }}
                             />
                             <Input
                                 type="text"
@@ -96,7 +96,7 @@ const DynamicForm = ({ fields, onSubmit, loading }) => {
                                     padding: '0.85rem 1rem', 
                                     borderRadius: '10px', 
                                     border: '1px solid rgba(255, 255, 255, 0.1)', 
-                                    background: 'rgba(15, 23, 42, 0.6)', 
+                                    background: '#181C20',
                                     color: '#f8fafc',
                                     fontSize: '1rem',
                                     transition: 'all 0.3s ease',
@@ -104,8 +104,8 @@ const DynamicForm = ({ fields, onSubmit, loading }) => {
                                     cursor: 'pointer'
                                 }}
                                 onFocus={(e) => {
-                                    e.target.style.borderColor = '#6366f1';
-                                    e.target.style.boxShadow = '0 0 0 3px rgba(99, 102, 241, 0.2)';
+                                    e.target.style.borderColor = '#047857';
+                                    e.target.style.boxShadow = '0 0 0 3px rgba(4, 120, 87, 0.2)';
                                 }}
                                 onBlur={(e) => {
                                     e.target.style.borderColor = 'rgba(255, 255, 255, 0.1)';
@@ -114,7 +114,7 @@ const DynamicForm = ({ fields, onSubmit, loading }) => {
                             >
                                 <option value="" disabled style={{ color: '#475569' }}>Select {field.label}</option>
                                 {field.options && field.options.map(opt => (
-                                    <option key={opt} value={opt} style={{ background: '#1e293b' }}>{opt}</option>
+                                    <option key={opt} value={opt} style={{ background: '#242B30' }}>{opt}</option>
                                 ))}
                             </select>
                         </div>
@@ -140,15 +140,15 @@ const DynamicForm = ({ fields, onSubmit, loading }) => {
                                 padding: '0.85rem 1rem', 
                                 borderRadius: '10px', 
                                 border: '1px solid rgba(255, 255, 255, 0.1)', 
-                                background: 'rgba(15, 23, 42, 0.6)', 
+                                background: '#181C20',
                                 color: '#f8fafc',
                                 fontSize: '1rem',
                                 transition: 'all 0.3s ease',
                                 outline: 'none'
                             }}
                             onFocus={(e) => {
-                                e.target.style.borderColor = '#6366f1';
-                                e.target.style.boxShadow = '0 0 0 3px rgba(99, 102, 241, 0.2)';
+                                e.target.style.borderColor = '#047857';
+                                e.target.style.boxShadow = '0 0 0 3px rgba(4, 120, 87, 0.2)';
                             }}
                             onBlur={(e) => {
                                 e.target.style.borderColor = 'rgba(255, 255, 255, 0.1)';
@@ -166,7 +166,7 @@ const DynamicForm = ({ fields, onSubmit, loading }) => {
                     width: '100%', 
                     marginTop: '1rem',
                     padding: '0.9rem',
-                    background: '#6366f1',
+                    background: '#047857',
                     color: 'white',
                     border: 'none',
                     borderRadius: '10px',
@@ -176,8 +176,8 @@ const DynamicForm = ({ fields, onSubmit, loading }) => {
                     transition: 'all 0.2s ease',
                     opacity: loading ? 0.7 : 1
                 }}
-                onMouseOver={(e) => !loading && (e.target.style.background = '#4f46e5')}
-                onMouseOut={(e) => !loading && (e.target.style.background = '#6366f1')}
+                onMouseOver={(e) => !loading && (e.target.style.background = '#065F46')}
+                onMouseOut={(e) => !loading && (e.target.style.background = '#047857')}
             >
                 {loading ? 'Processing...' : 'Submit Automatically'}
             </button>

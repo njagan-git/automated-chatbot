@@ -18,11 +18,11 @@ const Dashboard = () => {
     };
 
     return (
-        <div style={{ display: 'flex', flexDirection: 'column', height: '100vh', width: '100vw', background: '#0f172a', color: '#f8fafc', overflow: 'hidden' }}>
+        <div style={{ display: 'flex', flexDirection: 'column', height: '100vh', width: '100vw', background: '#181C20', color: '#f8fafc', overflow: 'hidden' }}>
             {/* Top Header */}
-            <div style={{ height: '70px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '0 2rem', background: 'rgba(30, 41, 59, 0.5)', backdropFilter: 'blur(10px)', borderBottom: '1px solid rgba(255,255,255,0.1)', flexShrink: 0 }}>
+            <div style={{ height: '70px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '0 2rem', background: '#242B30', backdropFilter: 'blur(10px)', borderBottom: '1px solid rgba(255,255,255,0.1)', flexShrink: 0 }}>
                 {/* Logo */}
-                <h2 style={{ fontSize: '1.5rem', fontWeight: 'bold', margin: 0, background: 'linear-gradient(to right, #818cf8, #a78bfa)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', letterSpacing: '0.5px' }}>
+                <h2 style={{ fontSize: '1.5rem', fontWeight: 'bold', margin: 0, background: 'linear-gradient(to right, #6EE7B7, #34D399)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', letterSpacing: '0.5px' }}>
                     Gov AI Portal
                 </h2>
 
@@ -30,15 +30,15 @@ const Dashboard = () => {
                 <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
                     <button 
                         onClick={resetChat}
-                        style={{ padding: '0.5rem 1rem', display: 'flex', alignItems: 'center', gap: '0.5rem', background: 'rgba(99, 102, 241, 0.1)', border: '1px solid rgba(99, 102, 241, 0.3)', borderRadius: '8px', cursor: 'pointer', color: '#818cf8', fontWeight: '600', transition: 'all 0.2s' }}
-                        onMouseOver={(e) => e.target.style.background = 'rgba(99, 102, 241, 0.2)'}
-                        onMouseOut={(e) => e.target.style.background = 'rgba(99, 102, 241, 0.1)'}
+                        style={{ padding: '0.5rem 1rem', display: 'flex', alignItems: 'center', gap: '0.5rem', background: 'rgba(4, 120, 87, 0.1)', border: '1px solid rgba(4, 120, 87, 0.3)', borderRadius: '8px', cursor: 'pointer', color: '#6EE7B7', fontWeight: '600', transition: 'all 0.2s' }}
+                        onMouseOver={(e) => e.target.style.background = 'rgba(4, 120, 87, 0.2)'}
+                        onMouseOut={(e) => e.target.style.background = 'rgba(4, 120, 87, 0.1)'}
                     >
                         <MessageSquarePlus size={18} /> New Chat
                     </button>
                     
                     <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', marginLeft: '1rem', paddingLeft: '1rem', borderLeft: '1px solid rgba(255,255,255,0.1)' }}>
-                        <div style={{ background: 'linear-gradient(135deg, #6366f1, #a78bfa)', color: 'white', width: '36px', height: '36px', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 'bold', fontSize: '1rem', boxShadow: '0 4px 10px rgba(99, 102, 241, 0.3)' }} title={user?.email}>
+                        <div style={{ background: 'linear-gradient(135deg, #047857, #34D399)', color: 'white', width: '36px', height: '36px', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 'bold', fontSize: '1rem', boxShadow: '0 4px 10px rgba(4, 120, 87, 0.3)' }} title={user?.email}>
                             {user?.name?.charAt(0).toUpperCase() || 'U'}
                         </div>
                         <div style={{ fontWeight: '600', color: '#e2e8f0', fontSize: '0.9rem' }}>
