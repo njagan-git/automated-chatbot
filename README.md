@@ -24,7 +24,7 @@ Automated Chatbot is a highly advanced, full-stack web application designed to a
 ---
 
 ##  Architecture Diagram
-*(Paste your Mermaid diagram here!)*
+![System Architecture](./docs/architecture.png)
 
 ---
 
