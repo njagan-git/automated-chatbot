@@ -8,12 +8,12 @@ Automated Chatbot is a highly advanced, full-stack web application designed to a
 
 ##  Deployed Links
 
-- **Main Chatbot App (Frontend)**: [https://automated-chatbot-1.vercel.app](https://automated-chatbot-1.vercel.app)
-- **Vahan Mock Portal (Frontend)**: [https://vahan-mock-portal.vercel.app](https://vahan-mock-portal.vercel.app)
-- **E-ID Mock Portal (Frontend)**: [https://mock-eid-portal.vercel.app](https://mock-eid-portal.vercel.app)
-- **Main Chatbot API (Backend)**: [https://chatbot-main-backend.onrender.com](https://chatbot-main-backend.onrender.com)
-- **Mock Vahan API (Backend)**: [https://mock-vahan-backend.onrender.com](https://mock-vahan-backend.onrender.com)
-- **Mock E-ID API (Backend)**: [https://mock-eid-backend.onrender.com](https://mock-eid-backend.onrender.com)
+- **Main Chatbot App (Frontend)**: [https://automated-chatbot-frontend.vercel.app](https://automated-chatbot-frontend.vercel.app)
+- **Vahan Mock Portal (Frontend)**: [https://automated-chatbot-vahan-frontend.vercel.app](https://automated-chatbot-vahan-frontend.vercel.app)
+- **E-ID Mock Portal (Frontend)**: [https://automated-chatbot-eid-frontend.vercel.app](https://automated-chatbot-eid-frontend.vercel.app)
+- **Main Chatbot API (Backend)**: [https://automated-chatbot-main-backend.onrender.com](https://automated-chatbot-main-backend.onrender.com)
+- **Mock Vahan API (Backend)**: [https://automated-chatbot-vahan.onrender.com](https://automated-chatbot-vahan.onrender.com)
+- **Mock E-ID API (Backend)**: [https://automated-chatbot-eid.onrender.com](https://automated-chatbot-eid.onrender.com)
 
 ---
 
