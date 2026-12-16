@@ -6,6 +6,12 @@ Automated Chatbot is a highly advanced, full-stack web application designed to a
 
 ---
 
+## Live Demo
+
+**[Automated Chatbot](https://automated-chatbot-frontend.vercel.app/)**
+
+---
+
 ##  Deployed Links
 
 - **Main Chatbot App (Frontend)**: [https://automated-chatbot-frontend.vercel.app](https://automated-chatbot-frontend.vercel.app)
