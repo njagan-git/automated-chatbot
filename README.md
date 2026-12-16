@@ -51,7 +51,7 @@ Automated Chatbot is a highly advanced, full-stack web application designed to a
 
 ##  Technology Stack
 
-- **Frontend:** React 18, Vite, React Router, Axios, Lucide Icons.
+- **Frontend:** React 19, Vite, React Router, Axios, Lucide Icons.
 - **Backend:** Node.js, Express.js.
 - **Database/Cache:** MongoDB Atlas, Redis (Upstash).
 - **Automation & AI:** Playwright, Google Generative AI (Gemini).
@@ -62,7 +62,7 @@ Automated Chatbot is a highly advanced, full-stack web application designed to a
 ##  Getting Started
 
 ### 1. Prerequisites
-- Node.js (v18+)
+- Node.js (22.x, v22.17.1 recommended)
 - MongoDB Atlas account (or local MongoDB)
 - Redis Cloud account (e.g., Upstash)
 - Google Gemini API Key
@@ -71,13 +71,22 @@ Automated Chatbot is a highly advanced, full-stack web application designed to a
 ### 2. Environment Variables
 Create a `.env` file in `backend/v1/` with the following variables:
 ```env
-PORT=5000
+PORT=3000
 MONGO_URI=your_mongodb_connection_string
 JWT_SECRET=your_jwt_secret
 REFRESH_TOKEN_SECRET=your_refresh_secret
 GEMINI_API_KEY=your_gemini_api_key
 BREVO_API_KEY=your_brevo_api_key
 REDIS_URL=your_redis_connection_url
+BREVO_FROM_EMAIL=your_verified_sender_email
+BREVO_FROM_NAME=your_sender_name
+NODE_ENV=development
+HEADLESS=true
+frontend_url=your_frontend_url
+VAHAN_MOCK_URL=your_vahan_frontend_url
+EID_MOCK_URL=your_eid_frontend_url
+VAHAN_BACKEND_URL=your_vahan_backend_url
+EID_BACKEND_URL=your_eid_backend_url
 ```
 
 ###  Enterprise Security
@@ -98,6 +107,7 @@ To ensure the platform is secure and ready for production, we implemented severa
 ```bash
 cd backend/v1
 npm install
+npx playwright install chromium
 npm start
 ```
 
