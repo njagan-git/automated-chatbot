@@ -30,7 +30,7 @@ Automated Chatbot is a highly advanced, full-stack web application designed to a
 
 ##  Key Features
 
-- **AI Intent Routing:** Uses Gemini 2.5 to intelligently parse user inputs, detect missing parameters (like missing vehicle state codes), and route the conversation to the correct automation flow.
+- **AI Intent Routing:** Uses Gemini 3.1 Flash-Lite to intelligently parse user inputs, detect missing parameters (like missing vehicle state codes), and route the conversation to the correct automation flow.
 - **Headless Automation:** Automates interactions with portals (filling forms, fetching data) using Playwright.
 - **Server-Driven UI (SDUI):** The React frontend is completely decoupled from the forms. The AI backend dictates exactly which form fields to render (`DynamicForm`), meaning new government services can be added without writing any new frontend code.
 - **Enterprise-Grade Security:** 
